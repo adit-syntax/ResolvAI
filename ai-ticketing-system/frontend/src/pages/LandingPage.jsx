@@ -1150,24 +1150,6 @@ export default function LandingPage({ onLogin }) {
                 </button>
               </div>
 
-              {/* Google OAuth Button */}
-              {googleClientId ? (
-                <>
-                  <GoogleOAuthButton
-                    onSuccess={(profile, token) => {
-                      onLogin(profile, token);
-                      setShowLoginModal(false);
-                    }}
-                    onError={setGoogleError}
-                  />
-                  {googleError && (
-                    <div className="flex items-start gap-2 bg-red-500/10 border border-red-500/20 rounded-lg px-3 py-2 text-red-400 text-xs mb-3">
-                      <AlertTriangle className="w-3.5 h-3.5 flex-shrink-0 mt-0.5" />
-                      <span>{googleError}</span>
-                    </div>
-                  )}
-                </>
-              ) : null}
 
               {/* Quick Demo Access Switcher */}
               <div className="mb-4">
