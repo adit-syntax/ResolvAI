@@ -255,9 +255,6 @@ export default function LandingPage({ onLogin }) {
             <a href="#architecture" className="hover:text-white transition-colors">Architecture</a>
             <a href="#compare" className="hover:text-white transition-colors">Compare</a>
             <button onClick={() => setShowDocsModal(true)} className="hover:text-white transition-colors">Documentation</button>
-            <a href="https://github.com/adit-syntax/ResolvAI" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors flex items-center gap-1">
-              GitHub <ArrowUpRight className="w-3 h-3 text-neutral-500" />
-            </a>
           </nav>
 
           {/* Header Action Buttons */}
