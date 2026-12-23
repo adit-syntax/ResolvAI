@@ -59,9 +59,3 @@ services:
       - key: VITE_GOOGLE_CLIENT_ID
         sync: false
 
-# ─── PostgreSQL Database ────────────────────────────────────────────────────────
-databases:
-  - name: ai-ticketing-db
-    plan: free
-    databaseName: ticketing
-    user: ticketing_user
