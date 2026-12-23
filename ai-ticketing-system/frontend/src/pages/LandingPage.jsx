@@ -1057,14 +1057,6 @@ export default function LandingPage({ onLogin }) {
             >
               Get Started for Free <ArrowRight className="w-4 h-4" />
             </button>
-            <a
-              href="https://github.com/adit-syntax/ResolvAI"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-6 py-3 rounded-lg border border-white/10 hover:border-white/20 text-neutral-200 font-medium text-sm hover:bg-white/5 transition-all flex items-center gap-2 active:scale-95"
-            >
-              Star on GitHub <ExternalLink className="w-4 h-4 text-neutral-500" />
-            </a>
           </div>
         </div>
       </section>
@@ -1079,7 +1071,6 @@ export default function LandingPage({ onLogin }) {
 
           <div className="flex items-center gap-6">
             <button onClick={() => setShowDocsModal(true)} className="hover:text-neutral-300 transition-colors">Documentation</button>
-            <a href="https://github.com/adit-syntax/ResolvAI" target="_blank" rel="noopener noreferrer" className="hover:text-neutral-300 transition-colors">GitHub</a>
           </div>
         </div>
       </footer>
